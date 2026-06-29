@@ -1,0 +1,35 @@
+﻿name     : filament/support
+descrip. : Core helper methods and foundation code for all Filament packages.
+keywords : 
+versions : v4.12.0-beta1
+type     : library
+license  : MIT License (MIT) (OSI approved) https://spdx.org/licenses/MIT.html#licenseText
+homepage : https://github.com/filamentphp/filament
+source   : [git] https://github.com/filamentphp/support.git 7d33cf52cc81f7c6886284377e8de6defa7b45b0
+dist     : [zip] https://api.github.com/repos/filamentphp/support/zipball/7d33cf52cc81f7c6886284377e8de6defa7b45b0 7d33cf52cc81f7c6886284377e8de6defa7b45b0
+names    : filament/support
+
+support
+issues : https://github.com/filamentphp/filament/issues
+source : https://github.com/filamentphp/filament
+
+autoload
+files
+psr-4
+Filament\Support\ => src
+
+requires
+php ^8.2
+ext-intl *
+blade-ui-kit/blade-heroicons ^2.5
+danharrin/livewire-rate-limiting ^2.0
+illuminate/contracts ^11.28|^12.0|^13.0
+kirschbaum-development/eloquent-power-joins ^4.0
+league/uri-components ^7.0
+livewire/livewire ^3.5
+nette/php-generator ^4.0
+ryangjchandler/blade-capture-directive ^1.0
+spatie/invade ^2.0
+spatie/laravel-package-tools ^1.9
+symfony/html-sanitizer ^7.0|^8.0
+symfony/console ^7.0|^8.0

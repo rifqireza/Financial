@@ -1,0 +1,36 @@
+﻿composer : The "5.0" constraint for "filament/filament" appears too strict and will likely not match what you want. See https://getcomposer.org/constraints
+At line:1 char:1
++ composer require filament/filament:"^5.0" -W --dry-run 2>&1 | Out-Fil ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The "5.0" const...org/constraints:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+./composer.json has been updated
+Running composer update filament/filament --with-all-dependencies
+Loading composer repositories with package information
+Updating dependencies
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - Root composer.json requires filament/filament 5.0 -> satisfiable by filament/filament[v5.0.0].
+    - Root composer.json requires laravel/framework ^13.8 -> satisfiable by laravel/framework[v13.8.0, ..., v13.17.0].
+    - filament/filament v5.0.0 requires filament/support v5.0.0 -> satisfiable by filament/support[v5.0.0].
+    - filament/support v5.0.0 requires illuminate/contracts ^11.28|^12.0 -> satisfiable by illuminate/contracts[v11.28.0, ..., v11.51.0, v12.0.0, ..., 
+v12.62.0].
+    - Conclusion: don't install laravel/framework v13.9.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.10.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.11.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.11.1 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.11.2 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.12.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.13.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.14.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.15.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.16.0 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.16.1 (conflict analysis result)
+    - Conclusion: don't install laravel/framework v13.17.0 (conflict analysis result)
+    - Only one of these can be installed: illuminate/contracts[v10.0.0, ..., v10.49.0, v11.0.0, ..., v11.51.0, v12.0.0, ..., v12.62.0, v13.0.0, ..., 
+v13.17.0], laravel/framework[v13.8.0, ..., v13.17.0]. laravel/framework replaces illuminate/contracts and thus cannot coexist with it.
+
+
+Installation failed, reverting ./composer.json and ./composer.lock to their original content.
