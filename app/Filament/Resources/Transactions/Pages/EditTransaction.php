@@ -15,11 +15,16 @@ class EditTransaction extends EditRecord
         $data['user_id'] = auth()->id();
         return $data;
     }
-    
+
     protected function getHeaderActions(): array
     {
         return [
             DeleteAction::make(),
         ];
+    }
+
+    protected function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
     }
 }
